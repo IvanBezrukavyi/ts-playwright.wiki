@@ -3,8 +3,8 @@
 
 2. Go to <your_repo> -> Settings -> Actions -> Change workflow permission
 <img width="1255" alt="image" src="https://github.com/IvanBezrukavyi/ts-playwright/assets/23241358/fea7c1bb-3fd1-4e82-b723-af2da425e220">
-3. Open your workflow.yml file and add this code snippet
-     
+3. Open your workflow.yml file and add this code snippet or investigate this [info](https://github.com/marketplace/actions/allure-report-with-history)
+
      `- name: Get Allure history
         uses: actions/checkout@v2
         if: always()
