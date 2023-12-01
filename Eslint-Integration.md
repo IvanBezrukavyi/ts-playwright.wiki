@@ -87,4 +87,23 @@ Here is my config file:
     }
 }
 ```
-1. 
+3. Add ESLint scripts to your package.json file:
+```
+  "scripts": {
+
+    "lint": "eslint ./tests/*.spec.ts",
+    "lint-fix": "eslint ./tests/*.spec.ts"
+  }
+```
+4. Run ESLint command for violation discovering:
+`npm run lint`
+This command will check all of your TypeScript files in the `tests` directory for ESLint violations
+Here is an example of the result:
+<img width="682" alt="image" src="https://github.com/IvanBezrukavyi/ts-playwright/assets/23241358/02699a91-7268-4f54-8cf7-779792739637">
+
+5. Run ESLint command to fix violations. Personally, I don't recommend using it. From my experience, you have to review particular cases independently.
+`npm run lint-fix`
+6. Additional notes:
+* You can customize the ESLint rules in your `.eslintrc.json` file to fit your specific needs.
+* You can use ESLint plugins to add additional rules and functionality.
+* You can integrate ESLint into your development workflow by using a pre-commit hook.
