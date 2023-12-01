@@ -1,11 +1,11 @@
 **ESLint is a static code analysis tool for identifying problematic patterns found in JavaScript code.**
-# Prerequisites:
+## Prerequisites:
 1. Node.js installed
 1. npm installed
 1. Playwright installed
 1. TypeScript installed
 
-# Steps:
+## Steps:
 1. Install ESLint and ESLint plugins:
 `npm install --save-dev eslint eslint-plugin-playwright @typescript-eslint/parser @typescript-eslint/eslint-plugin
 `
