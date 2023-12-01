@@ -7,7 +7,9 @@ Go to <your_repo> -> Settings -> Actions -> Change workflow permission
 <img width="1255" alt="image" src="https://github.com/IvanBezrukavyi/ts-playwright/assets/23241358/fea7c1bb-3fd1-4e82-b723-af2da425e220">
 ## 3. Add a build page to your repo
 <img width="1203" alt="image" src="https://github.com/IvanBezrukavyi/ts-playwright/assets/23241358/722d186e-ac7e-4932-b555-e3b05cee3b24">
+
 ## 4. Add needed code snippet to workflow.
+
 Open your workflow.yml file and add this code snippet or investigate this [wiki](https://github.com/marketplace/actions/allure-report-with-history)
 
      `- name: Get Allure history
