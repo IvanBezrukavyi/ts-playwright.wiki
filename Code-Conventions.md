@@ -1,4 +1,4 @@
-**### General:**
+### General:
 
 1. File Name Convention: CamelCase, e.g. utils.ts, map.ts, testData.ts
 1. Comments: Use comments to explain complex code and document APIs
