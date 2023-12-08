@@ -37,6 +37,13 @@ dotenv Specific:
 1. Use Husky to commit with lint and formatting checks
 1. Use pre-commit to run checks before pushing code
 
+### Version System
+1. Use the command line against VS Code interface. It will trigger code analysis before pushing to the branch
+There is a result:
+<img width="615" alt="image" src="https://github.com/IvanBezrukavyi/ts-playwright/assets/23241358/fecf8f07-f384-4077-a20f-6b8240d09c6b">
+
+ 
+
 ### Page Object Pattern:
 
 1. Create a separate class for each page in the application
